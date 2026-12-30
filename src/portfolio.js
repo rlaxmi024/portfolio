@@ -23,10 +23,10 @@ const greeting = {
   username: "Lakshmi Ramesh",
   title: "Hi, I'm Lakshmi",
   subTitle: emoji(
-    "A passionate Machine Learning Engineer specializing in deep learning, computer vision and multi-modal ML."
+    "I'm a Senior Systems Software Engineer at NVIDIA, working on GPU computing, AI training and inference."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/15RM7CuBe9hHLj7Rn1R_Kx-Ln9Ox035si/view?usp=share_link", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1JGKpzZU2cQPAqpJb8le7lVccrVPAGxSZ/view?usp=sharing",
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -35,7 +35,7 @@ const greeting = {
 const socialMediaLinks = {
   github: "https://github.com/rlaxmi024",
   linkedin: "https://www.linkedin.com/in/rlakshmi24/",
-  gmail: "lakshmi.ramesh.jobs@gmail.com",
+  gmail: "lakshmi.ghc@gmail.com",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -46,14 +46,8 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "About Me 👩‍💻",
   subTitle: [
-    "As a Machine Learning engineer, I have extensive experience in designing and",
-    " implementing deep learning models, including CNNs, transformers, and GNNs.",
-    " In addition, I have expertise in 3D segmentation, multi-modal navigation, depth estimation,",
-    " and image de-warping. My understanding of deep learning also covers advanced topics such as",
-    " optimization algorithms, domain generalization techniques, and attention mechanisms.",
-    " I am proficient in both PyTorch and TensorFlow and can quickly adapt to new development environments as needed.",
-    " I have successfully implemented various ML projects, ranging from image classification and natural language processing to time series forecasting and reinforcement learning.",
-    " I am also comfortable working with large datasets and using data processing and augmentation techniques to improve model performance."
+    "At NVIDIA, I build real-time video applications with CUDA, TensorRT and DeepStream. I also benchmark training and inference across GPUs and fine-tune language models on local hardware.",
+    " My graduate research at IUPUI focused on segmenting brain tumors in 3D MRI scans."
   ],
 
   skills: [
@@ -65,9 +59,7 @@ const skillsSection = {
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
-  softwareSkills: [
-
-  ],
+  softwareSkills: [],
   display: true // Set false to hide this section, defaults to true
 };
 
@@ -78,26 +70,27 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Purdue Univesity",
+      schoolName: "Purdue University (IUPUI)",
       logo: require("./assets/images/purdue.png"),
-      subHeader: "Master of Science in Computer Engineering",
+      subHeader: "Master of Science in Electrical and Computer Engineering",
       duration: "August 2021 - August 2023",
-      desc: "Participated in the research of Machine Learning and Computer Vision and worked towards publishing 2 papers.",
+      desc: "My master's thesis focused on 3D brain tumor segmentation using deep learning.",
       descBullets: [
-        "Coursework: Algorithms, Artificial Intelligence, Neural Networks, Social Networks with ML",
-        "Awarded USD 15,500 scholarship (top 2% among 8000 students",
-        "Held one Research Assistantship and 2 Teaching Assistantship positions in Machine Learning"
+        "Relevant Coursework: ECE_57000: Artificial Intelligence, ECE_62900: Neural Networks, ECE_59500: Social Networks with ML, ECE_602: Lumped System Theory, ECE_60800: Computational Models and Methods, ECE_53801: Discrete Event Dynamic Systems",
+        "Awarded USD 15,500 scholarship (top 2% among 8000 students)",
+        "Worked as a research assistant and teaching assistant at IUPUI."
       ]
     },
     {
-      schoolName: "Pune University",
+      schoolName: "Savitribai Phule Pune University",
       logo: require("./assets/images/sppu.png"),
-      subHeader: "Bachelor of Technology in Electronics and Telecommunication",
-      duration: "Aug 2016 - May 2020",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
+      subHeader: "Bachelor of Engineering in Electronics and Telecommunication Engineering",
+      duration: "August 2016 - April 2020",
+      desc: "PVG’s College of Engineering and Technology",
       descBullets: [
-        "Bachelor of Technology, Electronics and Telecommunication with a GPA: 8.8/10 ",
-        "Coursework: Artificial Intelligence, Image Processing, Machine Learning"
+        "Ranked in top 5 in the program.",
+        "Coursework: EnTC_404185D: Artificial Intelligence, EnTC_404185D: Image & Video Processing, EnTC_404191A: Machine Learning",
+        "Conducted a research with ARAI to develop a novel OCPP protocol to establish communication link between charge point and server for secure charging of EVs"
       ]
     }
   ]
@@ -131,53 +124,94 @@ const workExperiences = {
   title:"Experience 🏢",
   experience: [
     {
-      role: "CV/ML Research Assistant",
-      company: "UbiEi Lab, Purdue University",
-      companylogo: require("./assets/images/UbiEi_Lab.png"),
-      date: "Sep 2021 – Present",
-      desc: "Brain Tumor Segmentation from 3D MRI Scans",
+      role: "Senior Systems Software Engineer",
+      company: "NVIDIA",
+      companylogo: "https://avatars.githubusercontent.com/u/1728152?s=128",
+      date: "Joined NVIDIA in 2024",
       descBullets: [
-        "Developed a multimodal strategy with 4 MRI scan types for 3D segmentation of 3 brain tumor regions",
-        "Utilized feature fusion to select 2 modalities that reduced training time by 60% and model size by 40",
-        "Devised shifted-window cross-attention in PyTorch to attain a 91% dice score for a transformer model"
+        "Develop real-time video applications with CUDA, TensorRT and DeepStream.",
+        "Build Python and C++ benchmarks for AI training and inference on NVIDIA GPUs.",
+        "Led model fine-tuning on DGX Spark and built PyTorch and Unsloth benchmarks for the product launch."
       ]
     },
     {
-      role: "Software Developer Intern",
+      role: "Electronic Systems Engineer",
+      company: "Cummins",
+      companylogo: require("./assets/images/cummins.png"),
+      date: "Aug 2023 – Feb 2024",
+      desc: "Universal load driver",
+      descBullets: [
+        "Developed LabVIEW software to replace $90,000 in signal generators.",
+        "Implemented adaptive grouping for 32 analog and digital channels operating at different frequencies."
+      ]
+    },
+    {
+      role: "Machine Learning Research Assistant",
+      company: "UbiEi Lab, IUPUI",
+      companylogo: require("./assets/images/UbiEi_Lab.png"),
+      date: "Aug 2022 – Aug 2023",
+      desc: "Brain Tumor Segmentation from 3D MRI Scans",
+      descBullets: [
+        "Worked with radiologists to segment 3 tumor regions from 4 MRI sequences using 3D models.",
+        "Developed an uncertainty-based refinement method that achieved a 91% Dice score with UNETR in PyTorch.",
+        "Fused two MRI modalities using cross-attention, cutting training time by 60% and model size by 40%."
+      ]
+    },
+    {
+      role: "Machine Learning Research Assistant",
+      company: "UbiEi Lab, IUPUI",
+      companylogo: require("./assets/images/UbiEi_Lab.png"),
+      date: "2021–22 academic year",
+      desc: "First-year graduate research",
+      descBullets: [
+        "Studied machine learning methods for brain tumor segmentation in MRI scans."
+      ]
+    },
+    {
+      role: "Teaching Assistant",
+      company: "IUPUI",
+      companylogo: require("./assets/images/purdue.png"),
+      date: "2021–22 academic year",
+      desc: "ECE_66200: Pattern Recognition And Decision Making, ECE_62900: Neural Networks and Machine Learning, ECE_20400: Introduction to Electrical Circuits",
+      descBullets: [
+        " Conducted weekly lectures, project presentations and exams ",
+        " Assisted the instructor in grading weekly assignments, projects and quizzes",
+        " Conducted regular office hour to help students resolve their queries"
+      ]
+    },
+    {
+      role: "Software Engineer Intern",
       company: "Cummins Inc.",
       companylogo: require("./assets/images/cummins.png"),
       date: "May 2022 – Aug 2022",
       desc: "ULD for ECU Verification",
       descBullets: [
-        "Used NI hardware with integrated FPGA to improve the design of ULD for ECU verification in LabView",
-        "Impact: Reduced human intervention by 70% and improved fault detection using the automated system",
-        "Evaluated the results of 20 simulations and documented a 4-month software proposal for a team of 8"
-      ]    
+        "Simulated 20 load driver designs and proposed a four-month implementation plan for NI FPGA hardware.",
+        "Automated electronic control unit tests with a graphical interface, reducing manual intervention by 70%."
+      ]
     },
-
     {
-      role: "Machine Learning and Control Intern",
+      role: "Machine Learning & Control Intern",
       company: "KPIT",
       companylogo: require("./assets/images/kpit.jpg"),
       date: "Jan 2020 – Jan 2021",
-      desc: "AI based Pedestrian Avoidance System with intelligent Automated Braking",
+      desc: "Automotive driver assistance",
       descBullets: [
-        "Collaborated with the ADAS team to simulate 3 automotive systems in Simulink with CNN-guided control",
-        "Impact: Achieved a 40% faster response time than the human reaction time in the previous subsystem",
-        "Employed YOLOv4 and data augmentation for pedestrian and crosswalk detection with an mAP of 87%"
+        "Simulated three automotive systems with CNN-based control in Simulink for the driver assistance team.",
+        "Used YOLOv4 and data augmentation to detect pedestrians and crosswalks with 87% mean average precision.",
+        "Worked with business teams to deploy a 12 MB INT8 TensorFlow Lite model that ran 40% faster."
       ]
     },
-
     {
       role: "Machine Learning Intern",
       company: "Tata Consultancy Services",
       companylogo: require("./assets/images/tcs.jpg"),
       date: "Sep 2020 – Dec 2020",
-      desc: "NLP-based Emotion Detection Pipeline for Analyzing Reviews at Scale",
+      desc: "Emotion recognition for text",
       descBullets: [
-        "Designed an end-to-end NLP pipeline to enable large-scale emotion recognition for an in-house CRM tool",
-        "Impact: Improved platform efficiency by ~50% and reduced inference latency to 2.5 sec/1000 requests",
-        "Achieved an AUC score of 0.89 by creating an ensemble of 3 models composed of SVM, KNN and BERT"
+        "Built an emotion recognition pipeline for an internal natural language processing tool.",
+        "Fine-tuned BERT using masked language modeling and classification training, achieving an AUC of 0.93.",
+        "Defined API requirements for dynamic batching, reducing inference latency to 2.5 seconds per 1,000 calls."
       ]
     }
   ]
@@ -245,40 +279,28 @@ const achievementSection = {
 To know how to get github key look at readme.md */
 
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
+  showGithubProfile: "false", // Use the contact details below instead of the GitHub bio.
   display: true // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Research Papers",
+  title: "Research",
   projects: [
     {
       image: require("./assets/images/IEEE.png"),
-      projectName: "Deep Multimodal Cross-Attention Learning of Medical Images for Brain Tumor Segmentation",
-      projectDesc: "In IEEE review",
+      projectName: "Brain Tumor Segmentation",
+      projectDesc: "Master’s thesis · Purdue University (IUPUI), 2023",
       footerLink: [
         {
-          name: "Visit Website",
-          url: ""
-        }
-        //  you can add extra buttons here.
-      ]
-    },
-    {
-      image: require("./assets/images/IEEE.png"),
-      projectName: "Shifted-Window Cross-Attention in Hierarchical Hourglass Networks",
-      projectDesc: "In Progress",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: ""
+          name: "Read thesis",
+          url: "https://scholarworks.indianapolis.iu.edu/bitstreams/393a4956-b809-471b-8cc9-bb91a2a79203/download"
         }
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
 
@@ -342,8 +364,7 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+1-317-772-8022",
-  email_address: "saadpasta70@gmail.com"
+  email_address: socialMediaLinks.gmail
 };
 
 // Twitter Section

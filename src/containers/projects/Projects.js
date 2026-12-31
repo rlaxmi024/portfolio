@@ -8,7 +8,6 @@ export default function Projects() {
   const GithubRepoCard = lazy(() =>
     import("../../components/githubRepoCard/GithubRepoCard")
   );
-  const FailedLoading = () => null;
   const renderLoader = () => <Loading />;
   const [repo, setrepo] = useState([]);
   // todo: remove useContex because is not supported
@@ -28,9 +27,9 @@ export default function Projects() {
         })
         .catch(function (error) {
           console.error(
-            `${error} (because of this error, nothing is shown in place of Projects section. Also check if Projects section has been configured)`
+            `${error} (could not load personal repositories)`
           );
-          setrepoFunction("Error");
+          setrepoFunction([]);
         });
     };
     getRepoData();
@@ -39,14 +38,26 @@ export default function Projects() {
   function setrepoFunction(array) {
     setrepo(array);
   }
-  if (
-    !(typeof repo === "string" || repo instanceof String) &&
-    openSource.display
-  ) {
+  if (openSource.display) {
     return (
       <Suspense fallback={renderLoader()}>
         <div className="main" id="opensource">
-          <h1 className="project-title">Open Source Projects</h1>
+          <h1 className="project-title">Open Source Contributions</h1>
+          <article>
+            <h2>PyTorch · FlashAttention on Windows</h2>
+            <p>
+              I submitted a pull request to enable FlashAttention for scaled
+              dot-product attention in Windows builds of PyTorch with CUDA.
+            </p>
+            <a
+              href="https://github.com/pytorch/pytorch/pull/186343"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View PyTorch pull request #186343 ↗
+            </a>
+          </article>
+          {repo.length > 0 && <h2>Personal repositories</h2>}
           <div className="repo-cards-div-main">
             {repo.map((v, i) => {
               if (!v) {
@@ -69,6 +80,6 @@ export default function Projects() {
       </Suspense>
     );
   } else {
-    return <FailedLoading />;
+    return null;
   }
 }
